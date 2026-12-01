@@ -1,0 +1,2 @@
+Arquivo de exemplo utilizado para validar o upload no formulario Contact Us (TC06).
+Disciplina: Teste e Qualidade de Software - ADS.

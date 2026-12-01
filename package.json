@@ -1,0 +1,27 @@
+{
+  "name": "atividade-playwright-ads",
+  "version": "1.0.0",
+  "description": "Automação dos 10 primeiros casos de teste do Automation Exercise com Playwright e JavaScript.",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report"
+  },
+  "keywords": [
+    "playwright",
+    "javascript",
+    "qa",
+    "automationexercise",
+    "e2e"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11"
+  }
+}

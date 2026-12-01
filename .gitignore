@@ -1,0 +1,14 @@
+# Dependências
+node_modules/
+
+# Resultados e relatórios temporários do Playwright
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Sistema operacional e logs
+.DS_Store
+Thumbs.db
+npm-debug.log*
